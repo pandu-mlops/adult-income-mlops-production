@@ -1,0 +1,47 @@
+{
+    "model": "RandomForest",
+    "test_records": 348,
+    "metrics": {
+        "accuracy": 0.8103448275862069,
+        "precision": 0.7956989247311828,
+        "recall": 0.8409090909090909,
+        "f1_score": 0.8176795580110497
+    },
+    "confusion_matrix": [
+        [
+            134,
+            38
+        ],
+        [
+            28,
+            148
+        ]
+    ],
+    "classification_report": {
+        "Income <= 50K": {
+            "precision": 0.8271604938271605,
+            "recall": 0.7790697674418605,
+            "f1-score": 0.8023952095808383,
+            "support": 172.0
+        },
+        "Income > 50K": {
+            "precision": 0.7956989247311828,
+            "recall": 0.8409090909090909,
+            "f1-score": 0.8176795580110497,
+            "support": 176.0
+        },
+        "accuracy": 0.8103448275862069,
+        "macro avg": {
+            "precision": 0.8114297092791716,
+            "recall": 0.8099894291754757,
+            "f1-score": 0.810037383795944,
+            "support": 348.0
+        },
+        "weighted avg": {
+            "precision": 0.8112488956636774,
+            "recall": 0.8103448275862069,
+            "f1-score": 0.8101252248788763,
+            "support": 348.0
+        }
+    }
+}

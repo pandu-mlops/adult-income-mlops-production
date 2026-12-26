@@ -1,0 +1,66 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+venv312/
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+secrets/
+.aws/
+credentials
+credentials.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Trained model binaries
+*.pkl
+*.joblib
+*.model
+
+# MLflow local tracking database and artifacts
+mlflow.db
+mlflow.db-*
+*.sqlite
+*.sqlite3
+mlruns/
+mlartifacts/
+
+# Generated processed datasets
+data/processed/
+
+# Logs
+*.log
+logs/
+
+# Test and coverage files
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+temp/
+tmp/
+*.tmp
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Original reference repository and backup
+reference_repo/
+# Dataset - verify redistribution licence before publishing
+data/adult_final.csv
+project_structure.txt

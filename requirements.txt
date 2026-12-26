@@ -1,0 +1,16 @@
+pandas
+numpy
+scikit-learn
+joblib
+matplotlib
+seaborn
+pytest
+boto3
+sagemaker
+aws-cdk-lib
+constructs
+mlflow
+evidently
+prometheus-client
+fastapi
+uvicorn

@@ -1,0 +1,28 @@
+{
+    "approval_required": true,
+    "production_deployment_allowed": false,
+    "models": {
+        "AdultIncomeLogisticRegression": {
+            "version": 1,
+            "quality_gate_status": "PASS",
+            "eligible_for_review": true,
+            "approval_status": "APPROVED_FOR_DEMO",
+            "production_deployment_allowed": false,
+            "approved_for_demo": true,
+            "approved_at_utc": "2026-12-26T18:16:32.051330+00:00",
+            "approval_reason": "Approved for local learning and portfolio demonstration."
+        },
+        "AdultIncomeRandomForest": {
+            "version": 1,
+            "quality_gate_status": "PASS",
+            "eligible_for_review": true,
+            "approval_status": "APPROVED_FOR_DEMO",
+            "production_deployment_allowed": false,
+            "approved_for_demo": true,
+            "approved_at_utc": "2026-12-26T18:16:32.051330+00:00",
+            "approval_reason": "Approved for local learning and portfolio demonstration."
+        }
+    },
+    "approval_completed": true,
+    "approval_purpose": "LOCAL_DEMONSTRATION"
+}

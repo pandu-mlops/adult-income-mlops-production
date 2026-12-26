@@ -1,0 +1,15 @@
+{
+    "minimum_thresholds": {
+        "accuracy": 0.80,
+        "precision": 0.75,
+        "recall": 0.80,
+        "f1_score": 0.80
+    },
+    "model_registry": {
+        "logistic_regression": "AdultIncomeLogisticRegression",
+        "random_forest": "AdultIncomeRandomForest"
+    },
+    "validation_settings": {
+        "require_all_thresholds": true
+    }
+}
