@@ -1,0 +1,10 @@
+
+mlflow==3.19.0
+numpy==2.5.5
+pandas
+scikit-learn==1.10.0
+scipy==1.18.1
+skops==0.16.0
+fastapi==0.168.5
+uvicorn==0.58.0
+pydantic

@@ -1,0 +1,68 @@
+{
+    "test_records": 348,
+    "models": {
+        "AdultIncomeLogisticRegression": {
+            "metrics": {
+                "accuracy": 0.8132183908045977,
+                "precision": 0.8032786885245902,
+                "recall": 0.8352272727272727,
+                "f1_score": 0.8189415041782729
+            },
+            "checks": {
+                "accuracy": {
+                    "actual": 0.8132183908045977,
+                    "minimum_required": 0.8,
+                    "passed": true
+                },
+                "precision": {
+                    "actual": 0.8032786885245902,
+                    "minimum_required": 0.75,
+                    "passed": true
+                },
+                "recall": {
+                    "actual": 0.8352272727272727,
+                    "minimum_required": 0.8,
+                    "passed": true
+                },
+                "f1_score": {
+                    "actual": 0.8189415041782729,
+                    "minimum_required": 0.8,
+                    "passed": true
+                }
+            },
+            "quality_gate_status": "PASS"
+        },
+        "AdultIncomeRandomForest": {
+            "metrics": {
+                "accuracy": 0.8103448275862069,
+                "precision": 0.7956989247311828,
+                "recall": 0.8409090909090909,
+                "f1_score": 0.8176795580110497
+            },
+            "checks": {
+                "accuracy": {
+                    "actual": 0.8103448275862069,
+                    "minimum_required": 0.8,
+                    "passed": true
+                },
+                "precision": {
+                    "actual": 0.7956989247311828,
+                    "minimum_required": 0.75,
+                    "passed": true
+                },
+                "recall": {
+                    "actual": 0.8409090909090909,
+                    "minimum_required": 0.8,
+                    "passed": true
+                },
+                "f1_score": {
+                    "actual": 0.8176795580110497,
+                    "minimum_required": 0.8,
+                    "passed": true
+                }
+            },
+            "quality_gate_status": "PASS"
+        }
+    },
+    "quality_gate_status": "PASS"
+}

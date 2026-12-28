@@ -8,6 +8,7 @@ __pycache__/
 venv/
 venv312/
 .venv/
+venv_sagemaker/
 
 # Environment variables and secrets
 .env
@@ -64,3 +65,7 @@ reference_repo/
 # Dataset - verify redistribution licence before publishing
 data/adult_final.csv
 project_structure.txt
+
+# Generated SageMaker model artifacts
+models/sagemaker/
+models/sagemaker_aws/

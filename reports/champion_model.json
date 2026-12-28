@@ -1,0 +1,38 @@
+{
+    "selection_completed": true,
+    "selection_timestamp_utc": "2026-12-27T18:24:36.755321+00:00",
+    "selection_criteria": {
+        "primary": "Highest F1-score",
+        "secondary": "Highest accuracy",
+        "quality_gate_required": true,
+        "approval_required": true
+    },
+    "test_records": 348,
+    "champion": {
+        "model_name": "AdultIncomeLogisticRegression",
+        "version": 1,
+        "metrics": {
+            "accuracy": 0.8132183908045977,
+            "precision": 0.8032786885245902,
+            "recall": 0.8352272727272727,
+            "f1_score": 0.8189415041782729
+        },
+        "quality_gate_status": "PASS",
+        "approval_status": "PENDING_MANUAL_APPROVAL",
+        "production_deployment_allowed": false
+    },
+    "challengers": [
+        {
+            "model_name": "AdultIncomeRandomForest",
+            "version": 1,
+            "metrics": {
+                "accuracy": 0.8103448275862069,
+                "precision": 0.7956989247311828,
+                "recall": 0.8409090909090909,
+                "f1_score": 0.8176795580110497
+            },
+            "quality_gate_status": "PASS"
+        }
+    ],
+    "production_deployment_allowed": false
+}

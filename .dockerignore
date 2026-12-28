@@ -1,0 +1,33 @@
+
+# Python virtual environments
+.venv/
+venv/
+venv312/
+venv_sagemaker/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Git
+.git/
+
+# MLflow tracking database and registry artifacts
+mlflow.db
+mlruns/
+
+# Old model files
+models/
+
+# Unnecessary project folders
+infrastructure/
+monitoring/
+tests/
+docs/
+deploy/
+.github/
+
+# Large local project files
+project_structure.txt

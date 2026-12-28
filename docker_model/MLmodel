@@ -1,0 +1,23 @@
+artifact_path: file:C:/Users/abcde/adult-income-mlops-production/mlruns/1/models/m-265e0597c70c4d6ab66ff3aae5454283/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.12.10
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.10.0
+    skops_trusted_types: null
+mlflow_version: 3.19.0
+model_id: m-265e0597c70c4d6ab66ff3aae5454283
+model_size_bytes: 27635
+model_uuid: m-265e0597c70c4d6ab66ff3aae5454283
+prompts: null
+run_id: 48166c7c56c8483982d565d57f01514d
+utc_time_created: '2026-12-26 17:31:41.078925'
